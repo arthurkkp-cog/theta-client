@@ -6,10 +6,8 @@ import {
   PresetEnum,
 } from '../../theta-repository/options';
 import { NativeEventEmitter_addListener } from '../../__mocks__/react-native';
-import {
-  BaseNotify,
-  NotifyController,
-} from '../../theta-repository/notify-controller';
+import type { BaseNotify } from '../../theta-repository/notify-controller';
+import { NotifyController } from '../../theta-repository/notify-controller';
 import { CapturingStatusEnum } from '../../capture';
 
 describe('photo capture', () => {

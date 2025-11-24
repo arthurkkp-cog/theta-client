@@ -1,9 +1,7 @@
 import { NativeModules } from 'react-native';
 import { getTimeShiftCaptureBuilder, initialize } from '../../theta-repository';
-import {
-  BaseNotify,
-  NotifyController,
-} from '../../theta-repository/notify-controller';
+import type { BaseNotify } from '../../theta-repository/notify-controller';
+import { NotifyController } from '../../theta-repository/notify-controller';
 import { NativeEventEmitter_addListener } from '../../__mocks__/react-native';
 import { TimeShiftIntervalEnum } from '../../theta-repository/options';
 import { CapturingStatusEnum } from '../../capture';

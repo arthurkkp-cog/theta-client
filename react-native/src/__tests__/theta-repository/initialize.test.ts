@@ -1,5 +1,6 @@
 import { NativeModules } from 'react-native';
-import { ThetaConfig, ThetaTimeout, initialize } from '../../theta-repository';
+import type { ThetaConfig, ThetaTimeout } from '../../theta-repository';
+import { initialize } from '../../theta-repository';
 import {
   LanguageEnum,
   OffDelayEnum,

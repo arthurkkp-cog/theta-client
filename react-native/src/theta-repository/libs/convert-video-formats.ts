@@ -1,5 +1,6 @@
 import { NativeModules } from 'react-native';
-import { BaseNotify, NotifyController } from '../notify-controller';
+import type { BaseNotify } from '../notify-controller';
+import { NotifyController } from '../notify-controller';
 const ThetaClientReactNative = NativeModules.ThetaClientReactNative;
 
 const NOTIFY_PROGRESS = 'CONVERT-VIDEO-FORMATS-PROGRESS';

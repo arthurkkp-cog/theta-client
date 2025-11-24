@@ -1,8 +1,6 @@
 import { initialize, setApiLogListener } from '../../theta-repository';
-import {
-  BaseNotify,
-  NotifyController,
-} from '../../theta-repository/notify-controller';
+import type { BaseNotify } from '../../theta-repository/notify-controller';
+import { NotifyController } from '../../theta-repository/notify-controller';
 import { NativeEventEmitter_addListener } from '../../__mocks__/react-native';
 
 describe('setApiLogListener', () => {

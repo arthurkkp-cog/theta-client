@@ -1,10 +1,8 @@
 import { NativeModules } from 'react-native';
 import { convertVideoFormats, initialize } from '../../theta-repository';
 import { NativeEventEmitter_addListener } from '../../__mocks__/react-native';
-import {
-  BaseNotify,
-  NotifyController,
-} from '../../theta-repository/notify-controller';
+import type { BaseNotify } from '../../theta-repository/notify-controller';
+import { NotifyController } from '../../theta-repository/notify-controller';
 
 describe('convertVideoFormats', () => {
   const thetaClient = NativeModules.ThetaClientReactNative;
