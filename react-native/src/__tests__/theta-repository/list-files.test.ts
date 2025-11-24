@@ -1,11 +1,10 @@
 import { NativeModules } from 'react-native';
+import type { FileInfo, ThetaFiles } from '../../theta-repository';
 import {
   CodecEnum,
-  FileInfo,
   FileTypeEnum,
   ProjectionTypeEnum,
   StorageEnum,
-  ThetaFiles,
   listFiles,
 } from '../../theta-repository';
 

@@ -1,10 +1,8 @@
 import { NativeModules } from 'react-native';
+import type { BaseNotify } from '../../theta-repository/notify-controller';
+import { NotifyController } from '../../theta-repository/notify-controller';
+import type { CameraEvent } from '../../theta-repository';
 import {
-  BaseNotify,
-  NotifyController,
-} from '../../theta-repository/notify-controller';
-import {
-  CameraEvent,
   EventWebSocket,
   getEventWebSocket,
   initialize,
